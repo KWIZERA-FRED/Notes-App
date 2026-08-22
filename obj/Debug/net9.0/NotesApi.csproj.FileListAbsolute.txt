@@ -127,3 +127,4 @@ C:\Users\USER\Desktop\Programing\C#\NotesApp\NotesApi\obj\Debug\net9.0\refint\No
 C:\Users\USER\Desktop\Programing\C#\NotesApp\NotesApi\obj\Debug\net9.0\NotesApi.pdb
 C:\Users\USER\Desktop\Programing\C#\NotesApp\NotesApi\obj\Debug\net9.0\NotesApi.genruntimeconfig.cache
 C:\Users\USER\Desktop\Programing\C#\NotesApp\NotesApi\obj\Debug\net9.0\ref\NotesApi.dll
+C:\Users\USER\Desktop\Programing\C#\NotesApp\NotesApi\obj\Debug\net9.0\NotesApi.sourcelink.json
